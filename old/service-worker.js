@@ -1,4 +1,4 @@
-const CACHE_NAME = "skycast-v1";
+const CACHE_NAME = "Clima-v2";
 
 const ASSETS = [
   "./",
