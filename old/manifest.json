@@ -1,6 +1,6 @@
 {
-  "name": "SkyCast Weather Forecast",
-  "short_name": "SkyCast",
+    "name": "Clima Weather Forecast",
+  "short_name": "Clima",
   "description": "Real-time weather forecast application",
   "start_url": "./index.html",
   "display": "standalone",
