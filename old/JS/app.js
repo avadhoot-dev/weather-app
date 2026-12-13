@@ -588,3 +588,13 @@ window.betterfunc = betterfunc;
 
 // calling getcurrloc function for allowing access of curr position
 getCurrentLocation();
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("./service-worker.js")
+      .then(() => console.log("Service Worker registered"))
+      .catch((error) =>
+        console.error("Service Worker registration failed:", error),
+      );
+  });
+}
